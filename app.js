@@ -1,4 +1,4 @@
-const API_URL = "PASTE_YOUR_URL_HERE";
+const API_URL = "https://script.google.com/macros/s/AKfycbycykqiVPJwrbMeqe0jEQXbBVu_cw85Xa0acZVI9TdH5CFMxgis5RQIsXpXvfOoemf1/exec";
 
 let DATA = {};
 
